@@ -1,0 +1,6 @@
+{
+  "name": "极简时钟",
+  "description": "轻量桌面与床头时钟，支持公历农历、节气、实时天气、语音报时、屏幕常亮、后台运行、横竖屏切换、防误触锁屏与网络自动校时。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
