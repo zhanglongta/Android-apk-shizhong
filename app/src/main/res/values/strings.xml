@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">极简时钟</string>
+    <string name="notif_channel_name">后台时钟与报时</string>
+    <string name="notif_channel_desc">在后台保持时钟运行并支持定时语音报时</string>
+    <string name="notif_title">极简时钟运行中</string>
+    <string name="notif_action_speak">立即报时</string>
+    <string name="notif_action_stop">停止后台</string>
+    <string name="cd_speak_now">立即语音报时</string>
+    <string name="cd_lock_screen">锁定显示</string>
+    <string name="cd_unlock_screen">长按解锁屏幕</string>
+    <string name="cd_toggle_rotation">切换横竖屏</string>
+    <string name="cd_keep_screen_on">屏幕常亮开关</string>
+    <string name="cd_open_settings">打开设置</string>
+    <string name="cd_close_settings">关闭设置</string>
+    <string name="cd_sync_time">网络自动校时</string>
+    <string name="cd_refresh_weather">刷新天气</string>
+    <string name="cd_background_mode">后台运行开关</string>
+</resources>
